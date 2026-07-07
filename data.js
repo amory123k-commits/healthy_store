@@ -168,7 +168,7 @@ window.HS_DATA = {
       {
           id: 13,
           name: "Healthy Salted Caramel Sauce Zero treat ",
-          price: 175,
+          price: 185,
           currency: "ج.م",
           category: "الصلصات",
           weight: "300 جم",
@@ -179,7 +179,7 @@ window.HS_DATA = {
       {
           id: 14,
           name: "Healthy Chocolate Sauce  Zero treat",
-          price: 175,
+          price: 185,
           currency: "ج.م",
           category: "الصلصات",
           weight: "300 جم",
@@ -212,7 +212,7 @@ window.HS_DATA = {
       {
           id: 17,
           name: "Healthy Strawbeery Sauce Zero treat",
-          price: 140,
+          price: 150,
           currency: "ج.م",
           category: "الصلصات",
           weight: "300 جم",
@@ -433,25 +433,25 @@ window.HS_DATA = {
       {
           id: 37,
           name: "Apple cider vinegar",
-          price: 580,
+          price: 600,
           currency: "ج.م",
           category: "البسكويت والحلويات",
           weight: "473 ml",
           ingredients: "",
-          image: "imgs/Gemini_Generated_Image_ye0st5ye0st5ye0s.png",
+          image: "imgs/Gemini_Generated_Image_4kbn34kbn34kbn34.png",
           tags: ["Gluten-free"],
       },
       {
           id: 38,
           name: "Rice paper",
-          price: 230 ,
+          price: 250 ,
           
           
           currency: "ج.م",
           category: "البسكويت والحلويات",
           weight: "340 جم",
           ingredients: "",
-          image: "imgs/Gemini_Generated_Image_kvm39mkvm39mkvm3.png",
+          image: "imgs/Gemini_Generated_Image_natyepnatyepnaty.png",
           tags: ["Gluten-free"],
       },
       {
@@ -597,6 +597,76 @@ window.HS_DATA = {
           image: "imgs/Gemini_Generated_Image_ai2lr2ai2lr2ai2l.png",
           tags: ["Vegan 100%"],
       },
+      {
+          id: 52,
+          name:  "Rice vermicelli",
+          price: 0,
+          currency: "ج.م",
+          category: "المكرونات",
+          weight: "300 جم",
+          ingredients: "",
+          image: "imgs/WhatsApp Image 2026-07-05 at 4.54.49 PM.jpeg",
+          tags: [""],
+
+
+
+
+      },
+      {
+          id: 53,
+          name: "مكرونة فيردي",
+          price: 0,
+          currency: "ج.م",
+          category: "المكرونات",
+          weight: "250 جم",
+          ingredients: "Gluten free",
+          image: "imgs/WhatsApp Image 2026-07-05 at 4.56.59 PM.jpeg",
+          tags: ["Gluten free pasta"],
+
+
+
+
+
+
+
+      },
+
+      {
+
+          id: 54,
+          name: "Schar penne pasta ",
+          price: 210,
+          currency: "ج.م",
+          category: "المكرونات",
+          weight: "250 جم",
+          ingredients: "",
+          image: "imgs/WhatsApp Image 2026-07-05 at 4.43.50 PM.jpeg",
+          tags: ["Schar pasta"],
+
+
+
+      },
+
+      {
+
+          id: 55,
+          name: "lasagne con farina di Quinoa  granoro",
+          price: 0,
+          currency: "ج.م",
+          category: "المكرونات",
+          weight: "250 جم",
+          ingredients: "",
+          image: "imgs/WhatsApp Image 2026-07-05 at 4.42.47 PM.jpeg",
+          tags: [""],
+
+
+
+
+
+      },
+
+
   ],
 };
 
+  
